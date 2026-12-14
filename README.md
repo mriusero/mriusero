@@ -3,8 +3,7 @@ I run [Zebrary](https://zebrary.io), an applied AI studio.
 
 **What I work on**
 
-- **Reliability:** evaluation of LLM agents and RAG systems: golden datasets, LLM judges calibrated on human
-  labels, regression suites in CI, guardrails.
+- **Reliability:** evaluation of agents and RAG: golden datasets, calibrated LLM judges, CI regression suites.
 - **Efficiency:** cost and latency of LLM systems: prompt caching, model routing, quality parity before every switch.
 - **Build:** production AI systems: agents, RAG, document extraction, MCP servers.
 - **Models:** machine learning and deep learning: prediction, time series, vision, drift monitoring.
