@@ -1,4 +1,4 @@
-Applied AI engineer. Measure first, then build: every system ships with its numbers.
+I measure AI systems before anyone trusts them, then make the numbers move.
 Before AI, industrial engineering in aerospace: methods, process reliability, numbers before opinions.
 
 Running [Zebrary](https://zebrary.io), an applied AI studio.
